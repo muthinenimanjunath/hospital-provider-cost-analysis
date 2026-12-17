@@ -1,7 +1,20 @@
-/notebooks/models/
-/flask/models/
-.png
-.jpg
-.jpeg
-.pkl
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
 
+# Trained models (regenerate from notebooks)
+*.pkl
+/flask/models/
+
+# Generated / intermediate datasets (regenerate from notebooks, see data/README.md)
+data_collection/combined/*.csv
+data_processing/cleaned/*.csv
+eda/kpi_ready/*.csv
+ml_dataset/*.csv
+flask/data/*.csv
+data/intermediate/
+data/raw/bls/
+notebooks/artifacts/
