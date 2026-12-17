@@ -1,5 +1,23 @@
-pandas==2.2.2
-numpy==1.26.4
-matplotlib==3.9.2
-seaborn==0.13.2
+# Analysis & data pipeline
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+requests>=2.31          # Census ACS API
+openpyxl>=3.1           # BLS .xlsx files
+xlrd>=2.0               # BLS .xls files
 jupyter
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+
+# Machine learning
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2
+category_encoders>=2.6
+joblib>=1.4
+
+# Web app
+Flask>=3.0
